@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "getQuote": "Get Quote"
+  },
+  "hero": {
+    "badge": "🌍 Connecting Global Markets",
+    "title": "Your Trusted Partner in International Trade",
+    "description": "We specialize in general trading and export. We provide comprehensive solutions to develop your business across global markets.",
+    "cta1": "Start With Us Now",
+    "cta2": "Learn Our Services",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "title": "About Global Bridge",
+    "subtitle": "We specialize in general trading and export, connecting producers and importers worldwide with reliable and effective solutions",
+    "heading": "Our Journey in International Trade",
+    "description1": "Since our founding in 2010, we have become a trusted company in general trading and export. We handle diverse products from various sectors and deliver them to multiple global markets.",
+    "description2": "Today, we serve over 5,000 clients in different countries, dealing with diverse goods from agriculture and raw materials to manufactured products and electronics. Our specialized team ensures the success of every commercial transaction.",
+    "feature1": "Over 14 years of experience in international trade",
+    "feature2": "Recognized commercial and international certifications",
+    "feature3": "98% customer satisfaction and long-term relationships",
+    "features": {
+      "global": "Global Network",
+      "globalDesc": "Active in over 150 countries worldwide",
+      "team": "Professional Team",
+      "teamDesc": "Experts in international trade and export",
+      "speed": "Fast Execution",
+      "speedDesc": "Quick and efficient processing of commercial deals",
+      "standards": "High Standards",
+      "standardsDesc": "International certifications and industry best practices"
+    }
+  },
+  "services": {
+    "badge": "Our Comprehensive Services",
+    "title": "Integrated Commercial Solutions",
+    "subtitle": "We offer a comprehensive range of commercial and export services to support your business growth",
+    "service1": {
+      "title": "Supplier and Buyer Search",
+      "description": "We help you find reliable suppliers and potential buyers around the world",
+      "feature1": "Extensive database",
+      "feature2": "Reliability verification",
+      "feature3": "Detailed reports"
+    },
+    "service2": {
+      "title": "Contract and Document Management",
+      "description": "We handle all legal procedures, commercial and customs documents",
+      "feature1": "Legal contracts",
+      "feature2": "Shipping documents",
+      "feature3": "Certificates of origin"
+    },
+    "service3": {
+      "title": "Marketing Consultations",
+      "description": "We provide specialized consultations to develop your export and international marketing strategy",
+      "feature1": "Market studies",
+      "feature2": "Competitor analysis",
+      "feature3": "Marketing plans"
+    },
+    "service4": {
+      "title": "Negotiation and Deals",
+      "description": "We handle negotiations on your behalf to ensure the best terms and prices",
+      "feature1": "Professional negotiation",
+      "feature2": "Terms guarantee",
+      "feature3": "Interest protection"
+    },
+    "service5": {
+      "title": "Shipping and Distribution",
+      "description": "Comprehensive shipping and distribution services with real-time shipment tracking",
+      "feature1": "Sea and land shipping",
+      "feature2": "Shipment tracking",
+      "feature3": "Local distribution"
+    },
+    "service6": {
+      "title": "Logistics Support",
+      "description": "Integrated logistics solutions from storage to final distribution",
+      "feature1": "Secure storage",
+      "feature2": "Inventory management",
+      "feature3": "Fast distribution"
+    },
+    "learnMore": "Learn More",
+    "cta": "Want to expand your business?",
+    "ctaDesc": "Contact us today and get a free consultation from our expert team",
+    "ctaButton": "Get Free Consultation"
+  },
+  "projects": {
+    "badge": "Our Successful Projects",
+    "title": "Proven Success Stories",
+    "subtitle": "Learn about some of our successful projects and clients who trusted us",
+    "project1": {
+      "title": "Agricultural Products Export",
+      "category": "Agriculture",
+      "description": "Export of high-quality crops to European and Asian markets",
+      "volume": "500 tons",
+      "destinations": "8 countries",
+      "duration": "60 days"
+    },
+    "project2": {
+      "title": "Manufactured Products Import",
+      "category": "Manufacturing",
+      "description": "Import of manufactured products from China and Japan with local distribution",
+      "volume": "1000 units",
+      "destinations": "Asia",
+      "duration": "45 days"
+    },
+    "project3": {
+      "title": "Raw Materials Trading",
+      "category": "Raw Materials",
+      "description": "Export and import of raw materials and metals for various industries",
+      "volume": "2000 tons",
+      "destinations": "12 countries",
+      "duration": "90 days"
+    },
+    "viewAll": "View All Projects",
+    "volumeLabel": "Volume",
+    "destinationsLabel": "Destinations",
+    "durationLabel": "Duration"
+  },
+  "contact": {
+    "badge": "Contact Us",
+    "title": "We're Here to Help",
+    "subtitle": "Don't hesitate to contact us with any inquiries or requests. Our team is ready to assist you",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Business Hours",
+    "fullName": "Full Name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone Number",
+    "company": "Company Name",
+    "message": "Message",
+    "send": "Send Message",
+    "phone1": "+90 552 080 29 16",
+    "phone2": "+90 552 080 29 16",
+    "email1": "karim.amsha@gmail.com",
+    "email2": "karim.amsha@gmail.com",
+    "address1": "Istanbul, Turkey",
+    "address2": "Main Office",
+    "hours1": "Monday - Friday: 09:00 AM - 06:00 PM",
+    "hours2": "Saturday - Sunday: Closed"
+  },
+  "footer": {
+    "company": "Company",
+    "services": "Services",
+    "legal": "Legal",
+    "follow": "Follow Us",
+    "companyDesc": "A leading company in international trade and logistics, connecting producers and consumers worldwide.",
+    "copyright": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "contactFooter": "Contact Us",
+    "companyLink1": "About Us",
+    "companyLink2": "Our Services",
+    "companyLink3": "Projects",
+    "companyLink4": "News",
+    "servicesLink1": "Supplier Search",
+    "servicesLink2": "Warehouse Management",
+    "servicesLink3": "Customs Clearance",
+    "servicesLink4": "Land Transport"
+  }
+}

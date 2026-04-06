@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetler",
+    "projects": "Projeler",
+    "contact": "İletişim",
+    "getQuote": "Teklif Al"
+  },
+  "hero": {
+    "badge": "🌍 Küresel Pazarları Birleştirme",
+    "title": "Uluslararası Ticarette Güvenilir Ortağınız",
+    "description": "Genel ticaret ve ihracat konusunda uzmanız. Küresel pazarlarda işletmenizi geliştirmek için kapsamlı çözümler sunuyoruz.",
+    "cta1": "Şimdi Başlayın",
+    "cta2": "Hizmetlerimizi Öğrenin",
+    "scroll": "Keşfetmek için kaydırın"
+  },
+  "about": {
+    "title": "Global Bridge Hakkında",
+    "subtitle": "Genel ticaret ve ihracat konusunda uzmanız, üreticileri ve ithalatçıları güvenilir ve etkili çözümlerle dünya çapında birleştiriyoruz",
+    "heading": "Uluslararası Ticaretteki Yolculuğumuz",
+    "description1": "2010 yılında kuruluşumuzdan bu yana, genel ticaret ve ihracat alanında güvenilir bir şirket haline geldik. Çeşitli sektörlerden çeşitli ürünlerle uğraşıyor ve bunları birden fazla küresel pazara ulaştırıyoruz.",
+    "description2": "Bugün, farklı ülkelerde 5.000'den fazla müşteriye hizmet veriyoruz ve tarım ve hammaddelerden üretilmiş ürünlere ve elektroniklere kadar çeşitli mallarla uğraşıyoruz. Uzman ekibimiz her ticari işlemin başarısını sağlar.",
+    "feature1": "Uluslararası ticarette 14 yıldan fazla deneyim",
+    "feature2": "Tanınmış ticari ve uluslararası sertifikalar",
+    "feature3": "%98 müşteri memnuniyeti ve uzun vadeli ilişkiler",
+    "features": {
+      "global": "Küresel Ağ",
+      "globalDesc": "Dünya çapında 150'den fazla ülkede faaliyet",
+      "team": "Profesyonel Ekip",
+      "teamDesc": "Uluslararası ticaret ve ihracat uzmanları",
+      "speed": "Hızlı Yürütme",
+      "speedDesc": "Ticari anlaşmaların hızlı ve etkili işlenmesi",
+      "standards": "Yüksek Standartlar",
+      "standardsDesc": "Uluslararası sertifikalar ve endüstri en iyi uygulamaları"
+    }
+  },
+  "services": {
+    "badge": "Kapsamlı Hizmetlerimiz",
+    "title": "Entegre Ticari Çözümler",
+    "subtitle": "İşletmenizin büyümesini desteklemek için kapsamlı ticari ve ihracat hizmetleri sunuyoruz",
+    "service1": {
+      "title": "Tedarikçi ve Alıcı Arama",
+      "description": "Dünya çapında güvenilir tedarikçiler ve potansiyel alıcılar bulmanıza yardımcı oluyoruz",
+      "feature1": "Geniş veri tabanı",
+      "feature2": "Güvenilirlik doğrulaması",
+      "feature3": "Ayrıntılı raporlar"
+    },
+    "service2": {
+      "title": "Sözleşme ve Belge Yönetimi",
+      "description": "Tüm yasal prosedürleri, ticari ve gümrük belgelerini yönetiyoruz",
+      "feature1": "Yasal sözleşmeler",
+      "feature2": "Sevkiyat belgeleri",
+      "feature3": "Menşe sertifikaları"
+    },
+    "service3": {
+      "title": "Pazarlama Danışmanlığı",
+      "description": "İhracat ve uluslararası pazarlama stratejinizi geliştirmek için uzman danışmanlık sunuyoruz",
+      "feature1": "Pazar araştırması",
+      "feature2": "Rakip analizi",
+      "feature3": "Pazarlama planları"
+    },
+    "service4": {
+      "title": "Müzakere ve Anlaşmalar",
+      "description": "En iyi şartları ve fiyatları sağlamak için sizin adınıza müzakere yürütüyoruz",
+      "feature1": "Profesyonel müzakere",
+      "feature2": "Şart garantisi",
+      "feature3": "Çıkar koruması"
+    },
+    "service5": {
+      "title": "Nakliye ve Dağıtım",
+      "description": "Gerçek zamanlı sevkiyat takibi ile kapsamlı nakliye ve dağıtım hizmetleri",
+      "feature1": "Deniz ve kara nakliyesi",
+      "feature2": "Sevkiyat takibi",
+      "feature3": "Yerel dağıtım"
+    },
+    "service6": {
+      "title": "Lojistik Desteği",
+      "description": "Depolamadan son dağıtıma kadar entegre lojistik çözümleri",
+      "feature1": "Güvenli depolama",
+      "feature2": "Envanter yönetimi",
+      "feature3": "Hızlı dağıtım"
+    },
+    "learnMore": "Daha Fazla Bilgi",
+    "cta": "İşletmenizi genişletmek istiyor musunuz?",
+    "ctaDesc": "Bugün bize ulaşın ve uzman ekibimizden ücretsiz danışmanlık alın",
+    "ctaButton": "Ücretsiz Danışmanlık Alın"
+  },
+  "projects": {
+    "badge": "Başarılı Projelerimiz",
+    "title": "Kanıtlanmış Başarı Hikayeleri",
+    "subtitle": "Bazı başarılı projelerimizi ve bize güvenen müşterilerimizi öğrenin",
+    "project1": {
+      "title": "Tarım Ürünleri İhracatı",
+      "category": "Tarım",
+      "description": "Yüksek kaliteli mahsullerin Avrupa ve Asya pazarlarına ihracatı",
+      "volume": "500 ton",
+      "destinations": "8 ülke",
+      "duration": "60 gün"
+    },
+    "project2": {
+      "title": "Üretilmiş Ürünleri İthalatı",
+      "category": "İmalat",
+      "description": "Çin ve Japonya'dan üretilmiş ürünlerin ithalatı ve yerel dağıtımı",
+      "volume": "1000 birim",
+      "destinations": "Asya",
+      "duration": "45 gün"
+    },
+    "project3": {
+      "title": "Hammadde Ticareti",
+      "category": "Hammaddeler",
+      "description": "Çeşitli endüstriler için hammadde ve metallerin ihracatı ve ithalatı",
+      "volume": "2000 ton",
+      "destinations": "12 ülke",
+      "duration": "90 gün"
+    },
+    "viewAll": "Tüm Projeleri Görüntüle",
+    "volumeLabel": "Hacim",
+    "destinationsLabel": "Hedefler",
+    "durationLabel": "Süre"
+  },
+  "contact": {
+    "badge": "Bize Ulaşın",
+    "title": "Yardımcı Olmak İçin Buradayız",
+    "subtitle": "Herhangi bir sorunuz veya talebiniz varsa bizimle iletişime geçmekten çekinmeyin. Ekibimiz yardımcı olmaya hazır",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres",
+    "hours": "Çalışma Saatleri",
+    "fullName": "Tam Ad",
+    "emailLabel": "E-posta",
+    "phoneLabel": "Telefon Numarası",
+    "company": "Şirket Adı",
+    "message": "Mesaj",
+    "send": "Mesaj Gönder",
+    "phone1": "+90 552 080 29 16",
+    "phone2": "+90 552 080 29 16",
+    "email1": "karim.amsha@gmail.com",
+    "email2": "karim.amsha@gmail.com",
+    "address1": "İstanbul, Türkiye",
+    "address2": "Ana İş Merkezi",
+    "hours1": "Pazartesi - Cuma: 09:00 - 18:00",
+    "hours2": "Cumartesi - Pazar: Kapalı"
+  },
+  "footer": {
+    "company": "Şirket",
+    "services": "Hizmetler",
+    "legal": "Yasal",
+    "follow": "Bizi Takip Edin",
+    "companyDesc": "Uluslararası ticaret ve lojistik alanında öncü bir şirket, üreticileri ve tüketicileri dünya çapında birleştiriyoruz.",
+    "copyright": "Tüm hakları saklıdır",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Şartları",
+    "contactFooter": "Bize Ulaşın",
+    "companyLink1": "Hakkımızda",
+    "companyLink2": "Hizmetlerimiz",
+    "companyLink3": "Projeler",
+    "companyLink4": "Haberler",
+    "servicesLink1": "Tedarikçi Arama",
+    "servicesLink2": "Depo Yönetimi",
+    "servicesLink3": "Gümrük Clearance",
+    "servicesLink4": "Kara Taşımacılığı"
+  }
+}
